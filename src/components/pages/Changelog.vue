@@ -29,12 +29,23 @@
 				<li>A little bit of code cleanup</li>
 			</ul>
 		</details>
-		<details :open="true" id="api-2.0.1">
+		<details :open="true" id="api-2.0.2">
+			<summary class="h2">
+				<div>
+					<i class="bi bi-database" />
+					<span>API - v2.0.2</span>
+					<span class="badge rounded-pill text-bg-success">Latest</span>
+				</div>
+			</summary>
+			<ul>
+				<li>Updated dependencies to patch serious vulnerabilities</li>
+			</ul>
+		</details>
+		<details id="api-2.0.1">
 			<summary class="h2">
 				<div>
 					<i class="bi bi-database" />
 					<span>API - v2.0.1</span>
-					<span class="badge rounded-pill text-bg-success">Latest</span>
 				</div>
 			</summary>
 			<ul>
